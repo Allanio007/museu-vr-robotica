@@ -1,0 +1,442 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 25
+  productGUID: 4d6e7573-6575-7672-726f-626f74696361
+  AndroidProfiler: 0
+  AndroidFilterTouchesWhenObscured: 0
+  AndroidEnableSustainedPerformanceMode: 0
+  defaultScreenOrientation: 4
+  targetDevice: 2
+  useOnDemandResources: 0
+  accelerometerFrequency: 60
+  companyName: Allanio007
+  productName: Museu-VR-Robotica
+  defaultCursor: {fileID: 0}
+  cursorHotspot: {x: 0, y: 0}
+  m_SplashScreenBackgroundColor: {r: 0.13333334, g: 0.17254902, b: 0.21568628, a: 1}
+  m_ShowUnitySplashScreen: 1
+  m_ShowUnitySplashLogo: 1
+  m_SplashScreenOverlayOpacity: 1
+  m_SplashScreenAnimation: 1
+  m_SplashScreenLogoStyle: 1
+  m_SplashScreenDrawMode: 0
+  m_SplashScreenBackgroundAnimationZoom: 1
+  m_SplashScreenLogoAnimationZoom: 1
+  m_SplashScreenBackgroundLandscapeAspect: 1
+  m_SplashScreenBackgroundPortraitAspect: 1
+  m_SplashScreenBackgroundLandscapeUvs:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  m_SplashScreenBackgroundPortraitUvs:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  m_SplashScreenLogos: []
+  m_VirtualRealitySplashScreen: {fileID: 0}
+  m_HolographicTrackingLossScreen: {fileID: 0}
+  defaultScreenWidth: 1920
+  defaultScreenHeight: 1080
+  defaultScreenWidthWeb: 960
+  defaultScreenHeightWeb: 600
+  m_StereoRenderingPath: 2
+  m_ActiveColorSpace: 1
+  m_MTRendering: 1
+  mipStripping: 0
+  numberOfMipsStripped: 0
+  m_StackTraceTypes:
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  iosShowActivityIndicatorOnLoading: -1
+  androidShowActivityIndicatorOnLoading: -1
+  displayResolutionDialog: 0
+  resizableWindow: 0
+  useMacAppStoreValidation: 0
+  macAppStoreCategory: public.app-category.games
+  gpuSkinning: 1
+  xboxPIXTextureCapture: 0
+  xboxEnableAvatar: 0
+  xboxEnableKinect: 0
+  xboxEnableKinectAutoTracking: 0
+  xboxEnableFitnessCounting: 0
+  xboxEnableHeadOrientation: 0
+  xboxEnableGuest: 0
+  xboxEnableKinectGestures: 0
+  xboxOneResolution: 0
+  xboxOneSResolution: 0
+  xboxOneXResolution: 3
+  xboxOneMonoLoggingLevel: 0
+  xboxOneLoggingLevel: 1
+  xboxOneDisableEsram: 0
+  xboxOneEnableTypeOptimization: 0
+  xboxOneEnablePix: 0
+  xboxOneOverrideIdentifier: 
+  xboxOnePackageEncryption: 0
+  xboxOnePackageUpdateGranularity: 2
+  xboxOneDescription: 
+  xboxOneTitleId: 00000000
+  xboxOneContentId: {fileID: 0}
+  xboxOneProductId: 
+  xboxOneContentKey: 
+  xboxOneSocketNames: 
+  xboxOneSandboxId: RETAIL
+  xboxOneGameOsOverridePath: 
+  xboxOnePackagingOverridePath: 
+  xboxOneAppManifestOverridePath: 
+  xboxOneVersion: 1.0.0.0
+  xboxOnePackageEncryptionKey: 
+  xboxOneExcludedModules: []
+  xboxOneIsContentPackage: 0
+  xboxOneEnhancedXboxCompatibilityMode: 0
+  xboxOneEnableGPUVariability: 1
+  xboxOnePresentImmediateThreshold: 0
+  xboxOneSeriesXCompatibility: 0
+  xboxOneStreamingInstallLaunchRange: 20
+  xboxOneLanguage:
+  - 21
+  xboxOneCapability: []
+  xboxOneGameGore: 0
+  xboxOneExtensions: 
+  xboxOneAllowedProductIds: []
+  xboxOnePersistentLocalStorageSize: 0
+  xboxOneXTitleMemory: 8
+  xboxOneOverrideIdentifierType: 0
+  vrSettings:
+    cardboard:
+      depthFormat: 0
+      enableTransitionView: 0
+    daydream:
+      depthFormat: 0
+      useSustainedPerformanceMode: 0
+      enableVideoLayer: 0
+      useAsyncReprojection: 0
+      insertTransition: 1
+      minimumSupportedHeadTracking: 0
+      maximumSupportedHeadTracking: 1
+    hololens:
+      depthFormat: 1
+      depthBufferSharingEnabled: 0
+    lumin:
+      depthFormat: 0
+      frameTiming: 2
+      enableGLCache: 0
+      glCacheMaxBlobSize: 524288
+      glCacheMaxFileSize: 8388608
+  isWsaHolographicRemotingEnabled: 0
+  enableFrameTimingStats: 0
+  enableOpenGLProfilerGPURecorders: 1
+  useHDRDisplay: 0
+  hdrBitDepth: 0
+  m_ColorGamuts:
+  - 0
+  targetPixelDensity: 30
+  resolutionScalingMode: 0
+  resetResolutionOnWindowResize: 0
+  androidSupportedAspectRatio: 1
+  androidMaxAspectRatio: 2.1
+  applicationIdentifier:
+    Android: com.Allanio007.museuvrrobotica
+    Standalone: com.Allanio007.museuvrrobotica
+    iPhone: com.Allanio007.museuvrrobotica
+  buildNumber:
+    Standalone: 0
+    iPhone: 0
+    tvOS: 0
+  AndroidBundleVersionCode: 1
+  AndroidMinSdkVersion: 29
+  AndroidTargetSdkVersion: 32
+  AndroidPreferredInstallLocation: 1
+  aotOptions: 
+  stripEngineCode: 1
+  iPhoneStrippingLevel: 0
+  iPhoneScriptCallOptimization: 0
+  ForceInternetPermission: 0
+  ForceSDCardPermission: 0
+  CreateWallpaperShortcut: 0
+  APKExpansionFiles: 0
+  keepLoadedShadersAlive: 0
+  StripUnusedMeshComponents: 1
+  VertexChannelCompressionMask: 4054
+  iPhoneSdkVersion: 988
+  iOSTargetOSVersionString: 11.0
+  tvOSSdkVersion: 0
+  tvOSRequireExtendedGameController: 0
+  tvOSTargetOSVersionString: 12.0
+  uIPrerenderedIcon: 0
+  uIRequiresPersistentWiFi: 0
+  uIRequiresFullScreen: 1
+  uIStatusBarHidden: 1
+  uIExitOnSuspend: 0
+  uIStatusBarStyle: 0
+  appleTVSplashScreen: {fileID: 0}
+  appleTVSplashScreen2x: {fileID: 0}
+  tvOSSmallIconLayers: []
+  tvOSSmallIconLayers2x: []
+  tvOSLargeIconLayers: []
+  tvOSLargeIconLayers2x: []
+  tvOSTopShelfImageLayers: []
+  tvOSTopShelfImageLayers2x: []
+  tvOSTopShelfImageWideLayers: []
+  tvOSTopShelfImageWideLayers2x: []
+  iOSLaunchScreenType: 0
+  iOSLaunchScreenPortrait: {fileID: 0}
+  iOSLaunchScreenLandscape: {fileID: 0}
+  iOSLaunchScreenBackgroundColor:
+    serializedVersion: 2
+    rgba: 0
+  iOSLaunchScreenFillPct: 100
+  iOSLaunchScreenSize: 100
+  iOSLaunchScreenCustomXibPath: 
+  iOSLaunchScreeniPadType: 0
+  iOSLaunchScreeniPadImage: {fileID: 0}
+  iOSLaunchScreeniPadBackgroundColor:
+    serializedVersion: 2
+    rgba: 0
+  iOSLaunchScreeniPadFillPct: 100
+  iOSLaunchScreeniPadSize: 100
+  iOSLaunchScreeniPadCustomXibPath: 
+  iOSUseLaunchScreenStoryboard: 0
+  iOSLaunchScreenSBCustomXibPath: 
+  iOSDeviceRequirements: []
+  iOSURLSchemes: []
+  iOSBackgroundModes: 0
+  iOSMetalForceHardShadows: 0
+  metalEditorSupport: 1
+  metalAPIValidation: 1
+  iOSRenderExtraFrameOnPause: 0
+  iOSAppInBackgroundBehavior: 0
+  iOSExtensionProjectPattern: 
+  androidEnableDeprecatedAudio: 0
+  androidEnablePlayback: 1
+  androidMicrophonePermissionExplanation: 
+  androidEnableBurst: 1
+  androidMaxWorkerCount: 8
+  androidUseLowLatencyAudioOutput: 1
+  androidUseJobScheduler: 1
+  androidChunkBasedStreaming: 0
+  androidTargetArchitectures: 1
+  androidTargetDevices: 0
+  androidSplashScreenScale: 0
+  androidKeystoreName: 
+  androidKeyaliasName: 
+  androidBuildApkPerCpuArchitecture: 0
+  androidUseCustomKeystore: 0
+  androidSkipPermissionsDialog: 0
+  androidObbPublicKey: 
+  androidObbPatchPublicKey: 
+  androidUseAPKExpansionFiles: 0
+  honorOfKingsSDKVersion: 0
+  androidBannerEnabled: 0
+  androidBannerImage: {fileID: 0}
+  androidBannerScaleMode: 1
+  androidGamepadSupportLevel: 0
+  androidEnableGameCoreLayer: 0
+  androidEnableGameCoreLayer2: 0
+  androidMinGameCoreLayerVersion: 0
+  androidMinGameCoreLayerVersion2: 0
+  webGLMemorySize: 16
+  webGLExceptionSupport: 1
+  webGLNameFilesAsHashes: 0
+  webGLDataCaching: 1
+  webGLDebugSymbols: 0
+  webGLEmscriptenArgs: 
+  webGLModulesDirectory: 
+  webGLTemplate: APPLICATION:Default
+  webGLAnalyzeBuildSize: 0
+  webGLUseEmbeddedResources: 0
+  webGLCompressionFormat: 1
+  webGLLinkerTarget: 1
+  webGLThreadsSupport: 0
+  webGLDecompressionFallback: 0
+  webGLPowerPreference: 2
+  scriptingDefineSymbols:
+    Android: XR_OCULUS
+  platformArchitecture: {}
+  scriptingBackend:
+    Android: 1
+  il2cppCompilerConfiguration:
+    Android: 1
+  managedStrippingLevel: {}
+  incrementalIl2cppBuild: {}
+  suppressCommonWarnings: 1
+  allowUnsafeCode: 0
+  additionalIl2CppArgs: 
+  scriptingRuntimeVersion: 1
+  gcIncremental: 1
+  assemblyVersionValidation: 1
+  renderingPath: 1
+  mobileRenderingPath: 1
+  metroPackageName: MuseuVRRobotica
+  metroPackageVersion: 
+  metroCertificatePath: 
+  metroCertificatePassword: 
+  metroCertificateSubject: 
+  metroCertificateIssuer: 
+  metroCertificateNotAfter: 0000000000000000
+  metroCertificateFromStore: 0
+  metroExistingPFX: 
+  metroIAP: 0
+  metroWindowsStoreCategory: 00000000-0000-0000-0000-000000000000
+  metroTileShortName: MuseuVR
+  metroTileShowName: 0
+  metroMediumTileShowName: 0
+  metroLargeTileShowName: 0
+  metroWideTileShowName: 0
+  metroDefaultTileSize: 1
+  metroTileForegroundText: 2
+  metroTileBackgroundColor: {r: 0, g: 0.168627, b: 0.376471, a: 1}
+  metroSplashScreenBackgroundColor: {r: 0.12941177, g: 0.17254902, b: 0.21568628, a: 1}
+  metroSplashScreenUseBackgroundColor: 0
+  platformCapabilities: {}
+  metroFTAName: 
+  metroFTAFileTypes: []
+  metroProtocolName: 
+  metroCompilationOverrides: 1
+  tizenProductDescription: 
+  tizenProductURL: 
+  tizenSigningProfileName: 
+  tizenGPSPermissions: 0
+  tizenMicrophonePermissions: 0
+  tizenDeploymentTarget: 
+  tizenDeploymentTargetType: -1
+  tizenDeviceCapabilities: []
+  n3dsHorizontalPixelDensity: 400
+  n3dsVerticalPixelDensity: 240
+  n3dsEnableSharedListOB: 0
+  n3dsEnableSharedExtSaveData: 0
+  n3dsCartridgeSize: 0
+  n3dsWritableContentsSize: 0
+  n3dsLogoStyle: 3
+  n3dsTitle: Nintendo 3DS Application
+  n3dsProductCode: 
+  n3dsApplicationId: 0xFF3FF
+  PSMACCPublisherID: 00000000000
+  PSMACCPublisherName: DefaultPublisher
+  PSMACCApplicationID: 00000000000
+  PSMACCApplicationName: MuseuVRRobotica
+  PSMACCApplicationVersion: 01.00
+  PSMACCMinimumSystemVersion: 010000
+  PSMACCApplicationCategory: 0
+  PSMACCEntitlement: 0
+  PSMACCContentUsage: 0
+  PSMACCParentalLevel: 0
+  PSMACCContentRating:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  PSM4PackageAssets:
+  - 
+  PS4NPAgeRating: 12
+  PS4NPTitleSecret: 
+  PS4NPTrophyPackPath: 
+  PS4ParentalLevel: 11
+  PS4ContentID: ED1633-NPXX51362_00-XXXXXXXXXXXXXXXX
+  PS4Category: 0
+  PS4MasterVersion: 01.00
+  PS4AppVersion: 01.00
+  PS4AppType: 0
+  PS4ParamSfxPath: 
+  PS4VideoOutPixelFormat: 0
+  PS4VideoOutInitialWidth: 1920
+  PS4VideoOutReprojectionRate: 60
+  PS4PronunciationXMLPath: 
+  PS4PronunciationSIGPath: 
+  PS4BackgroundImagePath: 
+  PS4StartupImagePath: 
+  PS4StartupImagesFolder: 
+  PS4IconImagesFolder: 
+  PS4SaveDataImagePath: 
+  PS4SdkOverride: 
+  PS4Include3dAudAsset: 0
+  PS4Disable3dAud: 0
+  PS4MonoEnv: 
+  PS4SnapPath: 
+  PS4SnapOutput: 
+  PS4SquareButtonShortcut: 
+  PS4CrossButtonBehavior: 0
+  PS4DevelopmentKitLoginPassword: 
+  PS4RemotePlayKeyAssignment: -1
+  PS4PlayTogetherPlayerCount: 0
+  PS4EnterButtonAssignment: 1
+  PS4ApplicationParam1: 0
+  PS4ApplicationParam2: 0
+  PS4ApplicationParam3: 0
+  PS4ApplicationParam4: 0
+  PS4DownloadDataSize: 0
+  PS4GarlicHeapSize: 2048
+  PS4ProGarlicHeapSize: 2560
+  playerPrefsSupport: 0
+  enableApplicationExitTime: 0
+  resetInputAxes: 0
+  ps4EnableShareScreen: 1
+  ps4UseResolutionFallback: 0
+  restrictedAudioUsageRights: 0
+  ps4UseAudio3dBackend: 0
+  ps4UseLowGarlicFragmentedMemory: 0
+  ps4SocialScreenEnabled: 0
+  ps4ScriptOptimizationLevel: 0
+  ps4Audio3dVirtualSpeakerCount: 14
+  ps4attribCpuUsage: 0
+  ps4PatchPkgPath: 
+  ps4PatchLatestPkgPath: 
+  ps4PatchChangeinfoPath: 
+  ps4PatchDayOne: 0
+  ps4attribUserManagement: 0
+  ps4attribMoveSupport: 0
+  ps4attrib3DSupport: 0
+  ps4attribShareSupport: 0
+  ps4attribExclusiveVR: 0
+  ps4attribHDRSupport: 0
+  ps4attribCpuUsageHigh: 0
+  ps4attribQuickStart: 0
+  ps4attribRequiredDiskSpace: 0
+  ps4attribShareScreen: 0
+  ps4attribCameraSupport: 0
+  ps4attribGnmFlip: 0
+  ps4PatchInfo: 
+  ps4IncludedModules: []
+  ps4attribVROutputEnabled: 0
+  monoEnv: 
+  splashScreenBackgroundSourceLandscape: {fileID: 0}
+  splashScreenBackgroundSourcePortrait: {fileID: 0}
+  blurSplashScreenBackground: 1
+  spritePackerPolicy: 
+  webGLTemplate: APPLICATION:Default
+  scriptingDefineSymbols: {}
+  platformArchitecture: {}
+  scriptingBackend: {}
+  il2cppCompilerConfiguration: {}
+  managedStrippingLevel: {}
+  incrementalIl2cppBuild: {}
+  allowUnsafeCode: 0
+  useReleasePathForSandbox: 0
+  additionalIl2CppArgs: 
+  scriptingRuntimeVersion: 1
+  gcIncremental: 1
+  assemblyVersionValidation: 1
+  renderingPath: 1
+  mobileRenderingPath: 1
+  activeInputHandler: 0
+  windowsGamepadBackendHint: 0
+  cloudProjectId: 
+  framebufferDepthMemorylessMode: 0
+  qualitySettingsNames: []
+  projectName: 
+  organizationId: 
+  cloudEnabled: 0
+  enableNativePlatformBackendsForNewInputSystem: 0
+  disableOldInputManagerSupport: 0
+  legacyClampBlendShapeWeights: 1
